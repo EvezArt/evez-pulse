@@ -1,24 +1,22 @@
-# EVEZ Pulse
+# EVEZ Pulse — System Health Monitor
 
-Health check monitor for EVEZ services. Pings all running services and reports status.
+Real-time health monitoring and alerting for EVEZ microservices.
 
-## Install
+## What It Does
+- Health checks for all 25+ EVEZ services
+- Alert routing via Slack and Telegram
+- Uptime tracking and SLA reporting
+- Auto-restart on failure detection
+
+## Quick Start
+
 ```bash
+git clone https://github.com EVEZArt/evez-pulse.git
+cd evez-pulse
 pip install -r requirements.txt
-```
-
-## Run
-```bash
 python pulse.py
 ```
 
-## Test
-```bash
-pytest tests/
-```
-
-## Config
-Edit `config.yaml` to add/remove services.
-
 ---
-*Built by EVEZ Factory (Steven AI)*
+
+*Part of [EVEZ-OS](https://github.com/EvezArt/evez-os) • $6/mo • Zero API Cost*
